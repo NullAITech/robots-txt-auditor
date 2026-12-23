@@ -15,14 +15,14 @@
 | :---: | :---: | :---: | :---: |
 | 10–100 | A+ / A / B / C / F | 5 | 3 |
 
-- **Zoth Studio v2 Dossier**: [https://zoth.nullai.tech/tools/robots-txt-auditor](https://zoth.nullai.tech/tools/robots-txt-auditor)
-- **Repository**: [https://github.com/1nc0gn30/robots-txt-auditor](https://github.com/1nc0gn30/robots-txt-auditor)
+- **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/robots-txt-auditor](https://zoth.tech/tools/robots-txt-auditor)
+- **Repository**: [https://github.com/NullAITech/robots-txt-auditor](https://github.com/NullAITech/robots-txt-auditor)
 - **Default Loopback Endpoint**: `http://127.0.0.1:8086`
 
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/robots-txt-auditor.git
+git clone https://github.com/NullAITech/robots-txt-auditor.git
 cd robots-txt-auditor
 
 # Start the HTTP workstation and REST API on 127.0.0.1:8086
@@ -157,4 +157,4 @@ robots-txt-auditor/
 
 - Optional support: [Buy Us a Coffee via Stripe](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - **Solana Tip Address**: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`
-- Engineered by **Neal Frazier Tech (`@1nc0gn30`) • NullAI Platform** ([https://nullai.tech](https://nullai.tech)) • [GitHub Repository](https://github.com/1nc0gn30/robots-txt-auditor)
+- Engineered by **Neal Frazier Tech (`@1nc0gn30`) • NullAI Platform** ([https://nullai.tech](https://nullai.tech)) • [GitHub Repository](https://github.com/NullAITech/robots-txt-auditor)
